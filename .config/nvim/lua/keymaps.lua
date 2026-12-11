@@ -5,7 +5,7 @@ vim.keymap.set("", "/", "/\\c", {})
 vim.keymap.set("", "?", "?\\c", {})
 
 -- "-" to edit directory of current file
-vim.keymap.set("n", "-", ":e %:p:h<CR>", {silent=true})
+vim.keymap.set("n", "-", "<Plug>(nvim-dir-up)", {})
 
 -- shift-tab to inverse tab
 vim.keymap.set("i", "<S-Tab>", "<C-d>", {})
