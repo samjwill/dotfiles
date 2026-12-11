@@ -121,16 +121,6 @@ vim.keymap.set("n", "s", flash_jump_smartcase, {desc = "Flash"})
 vim.keymap.set("o", "s", flash_jump_smartcase, {desc = "Flash"})
 vim.keymap.set("x", "s", flash_jump_smartcase, {desc = "Flash"})
 
-vim.api.nvim_create_autocmd("FileType", {
-    pattern = "netrw",
-    callback = function(args)
-        vim.keymap.set("n", "s", flash_jump_smartcase, {
-            buffer = args.buf,
-            desc = "Flash",
-        })
-    end,
-})
-
 -------------------------------------------------------------------------------
 -- Built-in Undotree Plugin
 -------------------------------------------------------------------------------

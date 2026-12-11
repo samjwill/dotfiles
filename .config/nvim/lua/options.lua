@@ -55,14 +55,3 @@ vim.diagnostic.config
     virtual_lines = { current_line = true },
 }
 
--------------------------------------------------------------------------------
--- Netrw Options
--------------------------------------------------------------------------------
-vim.g.netrw_banner = 0
-
--- Hide . and .. directories.
-vim.g.netrw_list_hide = ""
-vim.g.netrw_list_hide = vim.g.netrw_list_hide.."^\\./"
-vim.g.netrw_list_hide = vim.g.netrw_list_hide.."," -- Append another
-vim.g.netrw_list_hide = vim.g.netrw_list_hide.."^\\.\\./"
-
