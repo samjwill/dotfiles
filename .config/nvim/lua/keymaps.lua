@@ -13,6 +13,9 @@ vim.keymap.set("i", "<S-Tab>", "<C-d>", {})
 -- Ctrl-q to send escape key to a terminal buffer
 vim.keymap.set("t", "<C-q>", "<Esc>", {})
 
+-- Ensure Ctrl-[ registers as escape (it usually does, but this guarantees it)
+vim.keymap.set("t", "<C-[>", "<Esc>", {remap = true})
+
 -- Escape key to actually escape a terminal buffer
 vim.keymap.set("t", "<Esc>", "<C-\\><C-n>", {})
 
